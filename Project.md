@@ -7,8 +7,7 @@
 - 일정 이상의 퀄리티를 만족시킨다. (조작감, 이펙트, 애니메이션 등에서 만족할 수 있는 퀄리티)
 
 ## 부가적 목표
-- 언리얼의 스마트 오브젝트를 활용한다. https://dev.epicgames.com/documentation/ko-kr/unreal-engine/smart-objects-in-unreal-engine---overview
-- 언리얼의 로코모션을 활용한다. https://dev.epicgames.com/documentation/ko-kr/unreal-engine/locomotion-in-unreal-engine
+- 언리얼의 다양한 기능들을 활용한다
 - 키보드, 게임 패드를 모두 지원하고, 게임 패드일 때를 구분해서 패드에 진동 효과를 준다.
 ---
 
